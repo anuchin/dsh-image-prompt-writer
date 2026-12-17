@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "title": "Image prompt writer",
+    "description": "Writes self-contained image prompts (Caption and Art Style) and keeps a gallery of every image you uploaded with its generated prompt."
+  },
+  "viewTitle": "Image prompts",
+  "panelTitle": "Image prompts",
+  "openSession": "Open session",
+  "empty": "Upload an image and ask for a description; each request and its generated prompt will appear here.",
+  "request": "Request",
+  "prompt": "Generated prompt",
+  "images": "Images",
+  "copy": "Copy",
+  "copied": "Copied"
+}
