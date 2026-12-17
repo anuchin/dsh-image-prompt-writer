@@ -721,6 +721,13 @@ window.__ModuleLoader__.load({
           ]),
         ]);
       }
+      /** Parse a response body, tolerating an empty or non-JSON one. */
+      async function jsonOf(response) {
+        const raw = await response.text();
+        if (raw.trim() === '') throw new Error(`HTTP ${response.status}`);
+        try { return JSON.parse(raw); } catch { throw new Error(`HTTP ${response.status}: ${raw.slice(0, 120)}`); }
+      }
+
       /**
        * Read and edit the system prompt every generation uses.
        * @returns the persona state for the editor.
